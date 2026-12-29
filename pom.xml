@@ -1,11 +1,16 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+
 	<modelVersion>4.0.0</modelVersion>
 	<groupId>com.mweka.natwende</groupId>
 	<artifactId>natwende-mukwai</artifactId>
 	<version>1.0-SNAPSHOT</version>
 	<name>natwende-mukwai</name>	
 	<url>http://www.natwende.com</url>
+    <packaging>pom</packaging>
+
 	<properties>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 		<maven.compiler.release>21</maven.compiler.release>
@@ -15,7 +20,7 @@
 		<omnifaces.version>5.6.1</omnifaces.version>
 		<org.mapstruct.version>1.5.2.Final</org.mapstruct.version>
 	</properties>
-	<packaging>pom</packaging>
+
 	<dependencyManagement>
 		<dependencies>
 			<dependency>
@@ -156,10 +161,12 @@
 			</plugins>
 		</pluginManagement>
 	</build>
+
 	<modules>
 		<module>natwende-client</module>
 		<module>natwende-datamodel</module>
 		<module>natwende-service</module>
 		<module>natwende-web</module>
 	</modules>
+
 </project>
