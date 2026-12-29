@@ -21,8 +21,10 @@ tomcat
 *.ear
 *.sar
 *.class
+*.bak
 
-# Maven 
+# Maven
+.mvn/
 target/
 
 # IntelliJ project files 
